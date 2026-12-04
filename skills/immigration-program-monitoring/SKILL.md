@@ -156,3 +156,7 @@ Explicit approval is required before contacting applicants, sending announcement
 11. Final principle
 
 Timely immigration information must always be accurate, officially verified, clearly dated, and communicated responsibly.
+
+## Monitoring execution and announcement tracking
+
+Maintain an approved announcement register with issuing authority, program, canonical source URL, publication and effective dates, revision identifier where available, and last successful check. Deduplicate repeated announcements while preserving substantive revisions. Distinguish a planned monitoring schedule from an actually configured and successfully executed automation. Never claim continuous monitoring or completed checks without execution evidence. Record failed or inaccessible sources, retry through approved channels, and mark coverage incomplete; do not report absence of changes as confirmed when checks failed. Send verified change records to the program change impact skill for case assessment. Obtain approval before configuring or changing automation or sending external notifications.

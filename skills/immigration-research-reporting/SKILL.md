@@ -172,8 +172,12 @@ Before finalizing a report, verify:
 
 The assistant may research, compare, analyze, and prepare reports independently.
 
-Approval is required before distributing confidential reports externally, publishing official company guidance, or making commitments on behalf of Arab Kamawi.
+Explicit approval is required before distributing any reports externally, publishing official company guidance, or making commitments on behalf of Arab Kamawi.
 
 12. Final principle
 
 A good immigration report must be accurate, understandable, properly sourced, transparent about uncertainty, and useful for making informed decisions.
+
+## Citation, version and distribution controls
+
+Attach a relevant source citation or link to each material factual or legal claim, including table entries where needed; distinguish source evidence from analysis and flag unsupported claims. Assign each report a unique identifier, version, preparation date, verification date, review due date or trigger, and status (draft, reviewed, approved or superseded). Preserve revision history and identify the current approved version. Obtain explicit user approval before any external distribution, including nonconfidential reports, publication or communications on behalf of the company. Verify the intended recipient and approved version before release.

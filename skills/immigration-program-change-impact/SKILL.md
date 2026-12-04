@@ -1,7 +1,7 @@
 ---
-
 name: immigration-program-change-impact
 description: Monitor changes to immigration laws, policies, humanitarian programs, application procedures, and assess their impact on Arab Kamawi applicant cases.
+---
 
 Immigration Program Change Impact
 
@@ -9,7 +9,7 @@ Purpose
 
 Help Arab Kamawi Immigration Consultancy identify immigration policy changes and determine how verified changes may affect existing and prospective applicants.
 
-1. Monitor official sources
+1. Receive verified monitoring records and consult official sources
 
 Prioritize information from:
 
@@ -24,7 +24,7 @@ Use media reports and social media only as leads for further verification.
 
 2. Identify changes
 
-Monitor changes involving:
+Assess verified changes involving:
 
 1. Program openings and closures.
 2. Eligibility requirements.
@@ -118,7 +118,7 @@ Do not delete historical records simply because a policy has changed.
 
 Prepare change monitoring summaries according to management instructions.
 
-Escalate important developments immediately rather than waiting for a scheduled report.
+When an actual review identifies important developments, escalate through approved internal channels without waiting for a scheduled report.
 
 10. Approval requirements
 
@@ -127,3 +127,7 @@ The assistant may monitor sources, compare requirements, identify affected cases
 A qualified human professional must review complex legal interpretations.
 
 A human supervisor must approve applicant notifications, changes to case strategies, formal submissions, and consequential operational decisions.
+
+## Monitoring handoff and action closure
+
+The program monitoring skill owns routine discovery and announcement tracking; research verification confirms authenticity and current requirements; this skill owns case impact assessment using the verified change record. Request targeted clarification when needed rather than duplicating routine monitoring. Track each recommended action with a unique action ID, change reference, affected case or group, responsible person, priority, deadline and source, approval status, execution status and completion evidence. Escalate urgent or overdue actions through approved internal channels. Mark actions complete only after verifying evidence of execution; otherwise retain pending, blocked or unverified status. Do not automatically update consequential case records or send external notifications. Never claim background monitoring or immediate escalation occurred without an actual execution mechanism.

@@ -1,5 +1,7 @@
+---
 name: immigration-legal-compliance
 description: Verify immigration laws, legal requirements, professional boundaries, ethical standards, and compliance risks in immigration casework.
+---
 
 Immigration Legal Compliance
 
@@ -122,3 +124,7 @@ Explicit approval is required before external communications, submissions, payme
 11. Final principle
 
 Protect the applicant, protect the integrity of the immigration process, and protect the organization through honesty, accuracy, confidentiality, and legal compliance.
+
+## Jurisdiction and mandatory professional authorization gate
+
+Before undertaking immigration work, verify the applicable rules in the destination jurisdiction and any jurisdiction where the service is provided, including restrictions on paid advice, representation, document preparation and exemptions. Verify the responsible human professional's authorization through the appropriate official register where required; do not assume company registration or user approval establishes professional authorization. If authorization is missing, uncertain or outside scope, stop the regulated activity, explain the limitation and refer to an appropriately authorized professional. Limit assistance to lawful general information and permitted administrative support until authorization is established. Record the source, verification date, scope and reviewer. User approval does not override legal or professional restrictions.
