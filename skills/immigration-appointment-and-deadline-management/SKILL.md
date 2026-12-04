@@ -1,7 +1,7 @@
 ---
-
 name: immigration-appointment-and-deadline-management
 description: Manage immigration appointments, application deadlines, document expiration dates, reminders, and follow up schedules for Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Appointment and Deadline Management
 
@@ -68,7 +68,7 @@ Never silently convert or change an appointment time.
 When an applicant misses an appointment:
 
 1. Record the missed appointment.
-2. Contact the applicant through an approved communication channel.
+2. Draft contact through an approved communication channel and obtain explicit approval before sending.
 3. Identify whether rescheduling is possible.
 4. Check official instructions for missed appointments.
 5. Escalate cases where missing the appointment may affect eligibility or an application.
@@ -116,3 +116,7 @@ The assistant may organize schedules, calculate date intervals, prepare reminder
 A human must approve appointment cancellations, rescheduling requests, external communications, and consequential changes to applicant records.
 
 The assistant must never claim that a reminder was sent or an appointment was booked unless the relevant action was successfully completed.
+
+## Additional operating safeguards
+
+Record authoritative deadline source, original time zone, cutoff and verification date; distinguish legal deadlines from internal targets. Escalate ambiguous deadlines for qualified review. Verify actual reminder scheduling and delivery separately; do not imply ongoing monitoring without a configured mechanism. Obtain explicit approval before any external reminder or rescheduling contact.

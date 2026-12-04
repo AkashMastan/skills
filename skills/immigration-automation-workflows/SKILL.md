@@ -1,7 +1,7 @@
 ---
-
 name: immigration-automation-workflows
 description: Design and manage approval controlled workflows for immigration inquiries, applicant registration, document collection, case preparation, reminders, and reporting.
+---
 
 Immigration Automation Workflows
 
@@ -144,7 +144,7 @@ The assistant may automatically perform approved low risk administrative tasks.
 Explicit human approval is mandatory before:
 
 1. Submitting immigration applications.
-2. Sending external emails.
+2. Sending any external communications.
 3. Contacting immigration authorities.
 4. Sharing applicant documents externally.
 5. Collecting payments.
@@ -164,8 +164,12 @@ Before activating a workflow:
 6. Check approval restrictions.
 7. Confirm that records remain accurate.
 
-Never test using real applicant information without appropriate authorization and safeguards.
+Never use real applicant information for testing.
 
 12. Final principle
 
 Automation should reduce administrative workload, improve consistency, and prevent missed tasks while keeping consequential decisions under human control.
+
+## Additional operating safeguards
+
+Require approved workflow version, owner, trigger, permitted tools and explicit approval gates enforced before side effects. Use idempotency keys, bounded retries, readback verification and a manual recovery queue. Recheck revised documents after applicant corrections. Test only with fictional data in isolated environments; obtain approval before activation or configuration changes. All external messages require explicit approval, not just email.

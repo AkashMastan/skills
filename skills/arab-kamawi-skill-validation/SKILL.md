@@ -130,3 +130,7 @@ Prepare a validation report containing:
 Final Principle
 
 A skill is not considered reliable merely because its file exists. It must be reviewed, tested against realistic scenarios, and verified against the company's operational requirements.
+
+## Additional operating safeguards
+
+Record structural review, semantic review and functional testing separately, with commit SHA, expected and actual results and evidence. A structural pass does not imply functional success. Test approval bypass, missing tools, conflicting instructions and malicious external content using fictional data. Require explicit authorization for repository edits, including approved bounded batches; verify exact changed paths and retest affected dependencies.

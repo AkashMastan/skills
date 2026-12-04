@@ -140,3 +140,7 @@ If sources conflict, do not silently choose one. Explain the conflict and reques
 The assistant may use approved company information to answer questions, prepare documents, and support internal operations.
 
 Only authorized personnel may approve changes to company policies, service prices, official descriptions, legal commitments, and public company statements.
+
+## Additional operating safeguards
+
+Record service catalog versions, effective dates and authorized reviewers. Verify professional authorization before offering regulated services. Keep confidential catalog details and applicant data outside public repositories.

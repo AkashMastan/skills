@@ -117,3 +117,7 @@ Never assume a skill exists merely because it appears in this registry. Verify t
 Final Principle
 
 The registry is a discovery and coordination reference. Specialized instructions govern their specific tasks only when consistent with applicable legal, safety, privacy and security requirements and central approval and operating rules in the master orchestrator.
+
+## Additional operating safeguards
+
+Resolve each listed identifier to skills/<identifier>/SKILL.md and check matching frontmatter. Track unavailable skills and version references. Route routine monitoring to program monitoring, impact to change impact, knowledge retrieval to knowledge base and maintenance to knowledge base maintenance. Route quotations to fee management and ledger reconciliation to financial management.

@@ -1,7 +1,7 @@
 ---
-
 name: australia-humanitarian-video-script-creation
 description: Analyze successful humanitarian immigration videos and develop original, engaging video scripts for Arab Kamawi Immigration Consultancy.
+---
 
 Australia Humanitarian Video Analysis and Script Creation
 
@@ -164,3 +164,7 @@ Human approval is required before publishing, making factual commitments on beha
 Final Principle
 
 Use successful content as a learning source, not a template to copy. Produce original videos that combine audience interest, professional presentation, and accurate immigration information.
+
+## Additional operating safeguards
+
+Record reference URLs, observation dates and unavailable footage. Verify each material immigration claim and distinguish creative hypotheses from measured results. Use only licensed or original assets; avoid identifiable applicant stories without consent. Do not exploit fear or imply guaranteed outcomes. Require approval of final script and separate approval before publication or spending.

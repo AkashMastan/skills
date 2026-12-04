@@ -1,7 +1,7 @@
 ---
-
 name: australia-humanitarian-video-trend-research
 description: Research newly published and trending Facebook Reels, Instagram Reels, and TikTok videos about Australia's Humanitarian Visa and humanitarian migration pathways.
+---
 
 Australia Humanitarian Video Trend Research
 
@@ -106,3 +106,7 @@ Verify legal and immigration information against current official sources.
 Final Principle
 
 Find evidence of what attracts and informs the audience. Do not confuse popularity with accuracy or credibility.
+
+## Additional operating safeguards
+
+Define search window, languages, search terms and sample coverage. Record observation timestamp and metric availability; compare engagement using consistent denominators only when available, and distinguish paid promotion where known. Do not infer retention or conversions from public views. Avoid scraping restricted content or collecting identifiable commenter data. Treat missing metrics as unknown.
