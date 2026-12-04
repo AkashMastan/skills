@@ -157,3 +157,7 @@ Explicit approval is required before contacting authorities, submitting applicat
 11. Final principle
 
 Every eligibility assessment must be evidence based, pathway specific, transparent about uncertainty, and supported by current official requirements.
+
+## Verification failure and reassessment
+
+If current official criteria cannot be verified, mark the affected criteria unverified, explain the limitation, and withhold a definitive assessment. Escalate complex legal questions, disputed interpretations and consequential eligibility decisions to an appropriately qualified or authorized immigration professional before reliance. Record source links, verification date, assumptions and a review date based on program volatility. Reassess when rules, deadlines, applicant circumstances or evidence change, and before submission. Do not treat a previous assessment as automatically current.

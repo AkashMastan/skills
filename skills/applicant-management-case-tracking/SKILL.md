@@ -1,7 +1,7 @@
 ---
-
 name: applicant-management-case-tracking
 description: Manage immigration applicants, case records, application progress, deadlines, follow ups, and internal reporting.
+---
 
 Applicant Management and Case Tracking
 
@@ -154,3 +154,7 @@ Explicit approval is required before sending communications, changing consequent
 11. Final principle
 
 Every applicant must have an accurate, traceable, organized, and confidential case record. No important deadline or applicant request should be overlooked.
+
+## Controlled status transitions and storage verification
+
+Use the normal progression from inquiry through assessment, collection, review, drafting, applicant approval, readiness, submission and decision, with documented exceptions for additional information, withdrawal, refusal or closure. Require evidence and authorized approval for consequential transitions, including readiness, submission, decision and closure. Record previous and new status, reason, actor, timestamp and evidence reference. Do not merge records without verified identity and authorization. Use only approved storage systems; verify successful writes by checking the returned record identifier and reading back the updated fields. If storage is unavailable or verification fails, report the update as pending or unverified, not completed. Prevent duplicate retries and preserve audit history.

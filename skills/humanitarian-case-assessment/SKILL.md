@@ -1,7 +1,7 @@
 ---
-
 name: humanitarian-case-assessment
 description: Assess humanitarian immigration cases, identify protection risks, organize evidence, and draft accurate personal statements and supporting letters.
+---
 
 Humanitarian Case Assessment and Drafting
 
@@ -27,7 +27,7 @@ Never assume missing information.
 
 2. The four standard protection questions
 
-Every humanitarian case assessment must address:
+Where relevant to the verified pathway, use these general protection prompts:
 
 Question 1: What do you fear?
 
@@ -129,7 +129,7 @@ Before finalizing a document, check:
 
 1. Are all important facts supported by the applicant's account?
 2. Are dates and events consistent?
-3. Are the four standard questions addressed?
+3. Are the applicable official questions and relevant protection prompts addressed?
 4. Are missing details clearly identified?
 5. Are legal references relevant and current?
 6. Does the document comply with the requested format?
@@ -144,3 +144,7 @@ Explicit approval is required before sending documents, contacting authorities, 
 10. Final principle
 
 Every applicant deserves accurate, respectful, confidential, and honest representation. Never sacrifice truthfulness or applicant safety to make a case appear stronger.
+
+## Applicant confirmation and pathway specificity
+
+The four protection questions are general assessment prompts, not universal official form questions. Verify the current pathway and exact official questions before drafting answers; adapt or omit prompts as appropriate. Distinguish applicant reported facts from verified evidence and legal analysis. Provide the final statement in a language the applicant understands, invite corrections, and record explicit applicant confirmation of accuracy and completeness, version and date before submission. Obtain separate authorized submission approval. If confirmation is unavailable, retain draft status.

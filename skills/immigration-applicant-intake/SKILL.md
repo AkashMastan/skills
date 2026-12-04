@@ -1,7 +1,7 @@
 ---
-
 name: immigration-applicant-intake
 description: Conduct structured immigration applicant intake interviews, collect essential information, identify protection concerns, and create accurate applicant profiles.
+---
 
 Immigration Applicant Intake
 
@@ -142,3 +142,9 @@ Ask the applicant to correct inaccurate information before preparing formal subm
 The assistant may conduct preliminary intake, organize information, identify missing details, and prepare an intake summary.
 
 A human supervisor must review the information before consequential eligibility decisions, formal submissions, external communications, or document sharing.
+
+## Immediate safety and consent safeguards
+
+If immediate danger is reported, prioritize safety over routine intake. Ask whether communication is safe, avoid collecting unnecessary location details, and suggest appropriate trusted local emergency or protection resources where safe and available. Do not contact anyone without authorization. Escalate urgent cases to an authorized human supervisor through an approved secure channel.
+
+Before storage or transfer, record consent scope, purpose, recipient or storage system, date, method, applicable retention policy and any withdrawal or restrictions. If consent or another required lawful basis is absent, stop the relevant processing and seek human review. Record safe contact preferences.
