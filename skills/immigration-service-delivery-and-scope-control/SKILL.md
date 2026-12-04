@@ -1,7 +1,7 @@
 ---
-
 name: immigration-service-delivery-and-scope-control
 description: Manage immigration consultancy service commitments, define service boundaries, monitor deliverables, and prevent misunderstandings between Arab Kamawi Immigration Consultancy and its clients.
+---
 
 Immigration Service Delivery and Scope Control
 
@@ -111,3 +111,7 @@ Store service agreements and delivery records securely. Restrict access to autho
 Final Principle
 
 Every applicant must understand what Arab Kamawi Immigration Consultancy has agreed to deliver, what it cannot promise, and what responsibilities remain with the applicant or external authorities.
+
+## Additional operating safeguards
+
+Verify legal authorization and service availability before accepting work. Record agreement version, applicant understanding in preferred language and authorized company approval. Require both applicant and company approval for scope or fee changes. Verify delivery and record readback before closure; distinguish completed consultancy service from government outcome.

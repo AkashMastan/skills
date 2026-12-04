@@ -1,7 +1,7 @@
 ---
-
 name: immigration-staff-training-and-onboarding
 description: Support staff onboarding, immigration consultancy training, operational guidance, and consistent service standards at Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Staff Training and Onboarding
 
@@ -79,7 +79,7 @@ Create training exercises involving:
 
 Use fictional applicant information in training exercises.
 
-Never use real applicant documents without appropriate authorization and safeguards.
+Never use real applicant documents in training exercises.
 
 6. Staff performance assessment
 
@@ -125,3 +125,7 @@ Ensure employees are informed about relevant changes.
 The assistant may prepare training materials, exercises, onboarding checklists, and assessment questions.
 
 A human supervisor must approve official training policies, employee permissions, competency certifications, and changes to staff responsibilities.
+
+## Additional operating safeguards
+
+Use fictional data exclusively in training exercises. Require role-specific competency checks, supervisor signoff and least privilege access before handling real cases. Record training version and reassessment triggers; revoke or adjust access through authorized administrators when roles change. Never claim training or certification completed without evidence.

@@ -1,7 +1,7 @@
 ---
-
 name: immigration-workflow-and-task-management
 description: Coordinate immigration consultancy workflows, assign tasks, monitor progress, manage dependencies, and ensure applicant cases move through approved operational stages.
+---
 
 Immigration Workflow and Task Management
 
@@ -22,8 +22,8 @@ Organize cases using these stages:
 7. Document verification.
 8. Case preparation.
 9. Quality assurance.
-10. Supervisor approval.
-11. Applicant confirmation.
+10. Applicant confirmation.
+11. Final supervisor approval.
 12. Submission, if authorized.
 13. Post submission monitoring.
 14. Decision received.
@@ -143,3 +143,7 @@ The assistant may create task recommendations, prepare workflow summaries, ident
 A human supervisor must approve consequential changes to case ownership, workflow policies, external commitments, submissions, payments, and applicant records.
 
 Never claim that an external action has been completed unless its completion has been verified.
+
+## Additional operating safeguards
+
+Use case tracking as the authoritative case status model; task statuses are separate. Record dependencies, blockers, owner and verified completion evidence. Obtain applicant confirmation before final supervisor submission approval, and repeat quality checks after material changes. Do not treat overdue as a replacement for underlying task status. Verify actual storage and escalation; require approval before external actions or workflow changes.

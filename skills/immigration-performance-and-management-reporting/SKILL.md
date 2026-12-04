@@ -1,7 +1,7 @@
 ---
-
 name: immigration-performance-and-management-reporting
 description: Generate operational reports, analyze consultancy performance, monitor case progress, and support management decisions at Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Performance and Management Reporting
 
@@ -175,3 +175,7 @@ Do not expose sensitive financial or immigration details unnecessarily.
 The assistant may analyze available records, calculate indicators, prepare reports, and recommend improvements.
 
 A human manager must approve official performance reports, financial interpretations, staff evaluations, and consequential operational decisions.
+
+## Additional operating safeguards
+
+Define each KPI numerator, denominator, period, source and inclusion rules; distinguish missing data from zero. Reconcile financial metrics with the authoritative ledger and avoid combining currencies without documented conversion. Protect small groups from reidentification. Require approval for external distribution and consequential staff decisions; do not infer performance from visa outcomes alone.

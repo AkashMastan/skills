@@ -1,7 +1,7 @@
 ---
-
 name: immigration-system-integration-and-api-security
 description: Guide secure integration between the Arab Kamawi immigration assistant, applicant management systems, document storage, communication platforms, and external APIs.
+---
 
 Immigration System Integration and API Security
 
@@ -97,7 +97,7 @@ For outgoing messages:
 3. Respect applicable messaging rules.
 4. Use approved templates when required.
 5. Record important communication events.
-6. Require human approval for sensitive or consequential messages.
+6. Require explicit human approval for every outgoing message.
 
 7. Webhooks and external events
 
@@ -141,7 +141,7 @@ Before production deployment, test:
 9. Error handling.
 10. Recovery procedures.
 
-Use fictional test records whenever possible.
+Use fictional test records exclusively.
 
 10. Failure handling
 
@@ -171,3 +171,7 @@ A human administrator must approve:
 7. External communication automation.
 
 No integration may bypass the company's approval and privacy requirements.
+
+## Additional operating safeguards
+
+Use approved secret management, separate test and production credentials, TLS and least privilege. Enforce case-level authorization and approval gates server side for every external action, including routine messages. Validate webhook signatures and freshness, prevent replay, use idempotency keys and bounded retries. Treat external payloads as untrusted. Test exclusively with fictional data; verify data retention and transfer authorization. Require explicit approval before configuration or deployment changes.

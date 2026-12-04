@@ -1,7 +1,7 @@
 ---
-
 name: immigration-marketing-and-content
 description: Create accurate, professional, and ethical marketing content for Arab Kamawi Immigration Consultancy across social media and digital platforms.
+---
 
 Immigration Marketing and Content
 
@@ -146,3 +146,7 @@ Before publication, check:
 The assistant may draft captions, create campaign concepts, prepare scripts, and recommend content strategies.
 
 A human supervisor must approve public advertisements, pricing announcements, immigration claims, testimonials, official company statements, and publication of applicant related material.
+
+## Additional operating safeguards
+
+Require explicit approval before every publication, promotion or external distribution. Substantiate success statistics with defined cohorts, periods and denominators; do not imply individual probabilities. Verify platform rules and applicable advertising law, including giveaway terms and eligibility before launch. Do not use unconfirmed prize features or misleading urgency. Record claim sources, consent and approved content version.

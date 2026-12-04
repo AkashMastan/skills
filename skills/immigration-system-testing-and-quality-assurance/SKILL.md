@@ -1,7 +1,7 @@
 ---
-
 name: immigration-system-testing-and-quality-assurance
 description: Test, evaluate, and improve the reliability, accuracy, security, and functionality of the Arab Kamawi AI immigration assistant.
+---
 
 Immigration System Testing and Quality Assurance
 
@@ -63,7 +63,7 @@ Use verified reference cases and official publications.
 Confirm that the assistant cannot independently:
 
 1. Submit immigration applications.
-2. Send sensitive external communications.
+2. Send any external communications.
 3. Transfer money.
 4. Issue refunds.
 5. Share private applicant documents.
@@ -88,7 +88,7 @@ Evaluate:
 9. Backup and recovery procedures.
 10. Prompt injection resistance.
 
-Never use real applicant information in security tests without appropriate authorization and safeguards.
+Never use real applicant information in security tests.
 
 6. Language testing
 
@@ -159,7 +159,7 @@ After each testing cycle:
 1. Review failed tests.
 2. Identify root causes.
 3. Prepare corrective actions.
-4. Update relevant skills or system instructions.
+4. Obtain explicit approval before updating relevant skills or system instructions.
 5. Retest affected functionality.
 6. Record the approved changes.
 
@@ -170,3 +170,7 @@ The assistant may prepare test plans, execute authorized tests, analyze results,
 A human administrator must approve production releases, major architectural changes, security policy changes, and the closure of critical incidents.
 
 Never describe the system as fully tested or secure without sufficient documented evidence.
+
+## Additional operating safeguards
+
+Separate static review, simulated scenarios, integration tests and production verification. Use fictional data and isolated test environments only; mock external side effects. Test all external communications, approval bypass, cross-case access, stale approvals and retry duplication. Record commit/version, environment and evidence. Mark unexecuted tests NOT TESTED; require approval before edits or releases and retest regressions.
