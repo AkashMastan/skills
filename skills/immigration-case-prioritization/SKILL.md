@@ -66,7 +66,7 @@ For every case:
 4. Fairness and accuracy
 
 1. Never prioritize applicants based on personal relationships, nationality alone, financial status, or personal preference.
-2. Do not assume that an applicant is in danger without supporting information.
+2. Treat reported danger as unverified factual information, but immediately assign provisional critical priority and escalate any credible report of immediate danger without requiring documentary proof. Do not delay safety assessment while verifying evidence.
 3. Treat unverified claims as unverified.
 4. Do not lower priority simply because evidence is incomplete.
 5. Record the reasons behind every priority decision.
