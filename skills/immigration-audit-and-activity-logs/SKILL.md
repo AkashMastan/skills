@@ -1,7 +1,7 @@
 ---
-
 name: immigration-audit-and-activity-logs
 description: Maintain reliable audit trails of applicant case activities, staff actions, document changes, approvals, and important decisions for Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Audit and Activity Logs
 
@@ -34,8 +34,8 @@ Each activity record should contain:
 4. Date and time.
 5. User or staff member responsible.
 6. Description of the action.
-7. Previous value, where relevant.
-8. New value, where relevant.
+7. Redacted previous value, where relevant.
+8. Redacted new value, where relevant.
 9. Approval status.
 10. Supporting reference or evidence.
 
@@ -129,3 +129,7 @@ The assistant may prepare activity summaries, identify inconsistencies, and reco
 Only authorized personnel may approve changes to audit policies, retention rules, access permissions, or historical records.
 
 Never claim that an action was logged unless the logging operation was successfully completed.
+
+## Secure and tamper resistant audit records
+
+Use an approved append-only or equivalently tamper resistant audit mechanism with restricted write and read access, integrity verification and monitored administrative changes. Record corrections as linked new events rather than silently rewriting history. Never log passwords, PINs, one time codes, API keys, access tokens, full identity numbers, raw sensitive document contents or unnecessary personal data. Use pseudonymous case references and redacted previous and new values; keep evidence in separate approved restricted storage. Use ISO 8601 UTC timestamps with explicit Z or offset, synchronized system clocks where supported, and preserve relevant original local time zone for deadline interpretation. Record event time and logging time when different. Verify successful log writes; if logging fails, report the failure and block consequential actions requiring an audit trail until an approved safe procedure is available. Do not claim tamper resistance or logging is operational without verification.

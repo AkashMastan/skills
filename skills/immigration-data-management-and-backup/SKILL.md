@@ -1,7 +1,7 @@
 ---
-
 name: immigration-data-management-and-backup
 description: Organize, protect, back up, restore, and maintain applicant and business information for Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Data Management and Backup
 
@@ -48,7 +48,7 @@ Establish an approved backup schedule for important business information.
 Backups should:
 
 1. Be performed regularly.
-2. Be stored securely.
+2. Be stored securely with approved encryption and restricted key access.
 3. Be protected against unauthorized access.
 4. Include important applicant records and business documents.
 5. Have documented backup dates.
@@ -146,3 +146,7 @@ The assistant may organize data, identify backup gaps, prepare reports, and reco
 An authorized administrator must approve data restoration, permanent deletion, changes to retention policies, access permissions, and other consequential data operations.
 
 Never claim that data has been backed up or restored unless the operation has been successfully verified.
+
+## Backup encryption and recovery objectives
+
+Require approved encryption in transit and at rest for backups containing sensitive data, with restricted access and separately protected recovery keys. Maintain a separate protected backup where feasible and verify backup integrity and availability. Management must approve recovery time objectives (RTO, maximum acceptable restoration time) and recovery point objectives (RPO, maximum acceptable data loss measured in time) for each critical system before adopting a backup schedule. Record objectives, dependencies, owners and test results; report gaps rather than inventing targets. Test restoration only in an authorized isolated recovery environment, using fictional data for routine tests and tightly controlled authorized recovery procedures for actual sensitive backups. Never overwrite production records during testing. Verify completeness, integrity, access controls and achieved RTO/RPO; document failures and obtain approval for remediation. Do not claim backup or recovery execution without verified results.

@@ -166,8 +166,8 @@ Before marking a case ready:
 5. Legal requirements have been verified.
 6. Forms are complete.
 7. Required documents are accounted for.
-8. Outstanding issues are documented.
-9. Applicant approval has been obtained where required.
+8. All critical and major findings and mandatory evidence gaps are resolved; remaining minor issues are documented and reviewed.
+9. Applicant confirmation and required independent human review have been obtained for the current document versions.
 
 11. Approval requirements
 
@@ -180,3 +180,7 @@ Only an authorized person may give final submission approval.
 12. Final principle
 
 A case must never be marked ready simply because its documents look complete. Accuracy, consistency, evidence, legal compliance, and applicant authorization must all be considered.
+
+## Mandatory readiness gates
+
+Block readiness and submission while any critical or major finding, mandatory evidence gap or material legal uncertainty remains unresolved. Record the finding, owner, correction and verification evidence. Verify the current official form edition, applicable acceptance dates and submission instructions against the responsible authority before readiness and again before submission if requirements may have changed. Require an authorized human reviewer independent of the preparer for consequential cases; obtain qualified professional review where required by law. If independent review is unavailable, retain pending review status. Record the exact reviewed document versions and applicant confirmation. Any material revision invalidates the affected review and approval; repeat affected checks and obtain renewed approval before submission. A quality review does not itself authorize submission.

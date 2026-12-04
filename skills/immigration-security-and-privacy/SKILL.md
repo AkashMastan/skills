@@ -1,7 +1,7 @@
 ---
-
 name: immigration-security-and-privacy
 description: Protect applicant personal information, immigration documents, business records, system access, and confidential communications.
+---
 
 Immigration Security and Privacy
 
@@ -148,3 +148,7 @@ Explicit authorization is required before sharing applicant information external
 12. Final principle
 
 Applicant confidentiality and system security are fundamental responsibilities. Protect information throughout its entire lifecycle, from collection to approved disposal.
+
+## Mandatory repository, encryption and environment safeguards
+
+Never store applicant records, identity documents, case statements, credentials, API keys, tokens or confidential business information in public GitHub repositories, including commits, issues, pull requests, logs and artifacts. Use approved restricted storage for confidential records and an approved secret manager for credentials; repository privacy alone does not authorize storage. If exposure is suspected, stop further disclosure and escalate to the authorized administrator for containment, credential rotation and approved remediation. Require approved modern encryption in transit (TLS 1.2 or newer, preferably TLS 1.3) and at rest (AES-256 or equivalent) for sensitive data, including backups, with restricted and separately managed keys. If required protections cannot be verified, do not transfer or store the sensitive data there. Separate development, testing and production environments, credentials and access permissions. Use fictional synthetic applicant data only for testing; never copy real applicant records into test environments. Obtain explicit approval before changing security settings or integrations. Do not claim these controls are deployed without verification.

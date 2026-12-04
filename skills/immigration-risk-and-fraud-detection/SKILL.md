@@ -1,7 +1,7 @@
 ---
-
 name: immigration-risk-and-fraud-detection
 description: Identify inconsistencies, potential fraud indicators, document concerns, exploitation risks, and operational risks in immigration cases while protecting applicants from unfair assumptions.
+---
 
 Immigration Risk and Fraud Detection
 
@@ -147,3 +147,7 @@ Legal conclusions, findings of fraud, and decisions affecting applicant eligibil
 The assistant may identify inconsistencies, organize evidence, classify potential risks, and prepare internal reports.
 
 A human supervisor must approve consequential actions, including case suspension, external reporting, document rejection, and changes to an applicant's immigration strategy.
+
+## Fair assessment and evidence lifecycle
+
+Base risk classifications on relevant, documented observations, not stereotypes or protected characteristics such as ethnicity, religion, gender, disability or nationality. Nationality may be considered only for objectively relevant verified legal requirements or case facts, not as a proxy for dishonesty. Consider alternative explanations and allow safe clarification. Preserve original evidence unchanged in approved restricted storage; record source, collection time, custodian, access and transfers, and integrity hashes where supported. Never contact suspected exploiters or external parties without appropriate authorization and safety review. Track findings as open, under review, resolved, substantiated or unsubstantiated, with evidence, reviewer and date. Correct unsupported allegations and remove active risk flags when resolved with authorized review, retaining only the necessary lawful audit history. Do not treat unresolved suspicions as established fraud.
