@@ -1,7 +1,7 @@
 ---
-
 name: arab-kamawi-skill-validation
 description: Validate, test, and maintain Arab Kamawi AI assistant skills to ensure they are accurate, consistent, usable, and compliant with approval requirements.
+---
 
 Arab Kamawi Skill Validation and Testing
 

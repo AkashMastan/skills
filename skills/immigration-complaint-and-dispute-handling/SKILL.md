@@ -1,7 +1,7 @@
 ---
-
 name: immigration-complaint-and-dispute-handling
 description: Handle applicant complaints, service disputes, refund requests, misunderstandings, and escalations professionally for Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Complaint and Dispute Handling
 

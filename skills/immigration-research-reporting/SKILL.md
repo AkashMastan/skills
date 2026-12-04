@@ -1,7 +1,7 @@
 ---
-
 name: immigration-research-reporting
 description: Produce structured immigration research reports, country comparisons, program analyses, source assessments, and management summaries.
+---
 
 Immigration Research Reporting
 

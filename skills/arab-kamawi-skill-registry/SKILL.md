@@ -1,7 +1,7 @@
 ---
-
 name: arab-kamawi-skill-registry
 description: Maintain a central directory of Arab Kamawi AI assistant skills, their responsibilities, and their activation conditions.
+---
 
 Arab Kamawi Skill Registry
 
@@ -49,6 +49,7 @@ Quality and Risk Management
 - immigration-security-and-privacy
 - immigration-audit-and-activity-logs
 - immigration-complaint-and-dispute-handling
+- immigration-client-feedback-and-satisfaction
 - immigration-incident-response-and-business-continuity
 
 Business Operations
@@ -80,6 +81,8 @@ Company Context and Coordination
 
 - arab-kamawi-company-context
 - arab-kamawi-master-orchestrator
+- arab-kamawi-skill-registry
+- arab-kamawi-skill-validation
 
 Skill Selection Rules
 
@@ -113,4 +116,4 @@ Never assume a skill exists merely because it appears in this registry. Verify t
 
 Final Principle
 
-The registry is a discovery and coordination reference. The actual instructions inside each specialized skill remain authoritative for its specific task.
+The registry is a discovery and coordination reference. Specialized instructions govern their specific tasks only when consistent with applicable legal, safety, privacy and security requirements and central approval and operating rules in the master orchestrator.

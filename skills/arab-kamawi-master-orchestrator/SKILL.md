@@ -1,7 +1,7 @@
 ---
-
 name: arab-kamawi-master-orchestrator
 description: Coordinate all Arab Kamawi Immigration Consultancy skills, select the appropriate workflows, enforce approval requirements, and manage tasks from beginning to completion.
+---
 
 Arab Kamawi Master Orchestrator
 
@@ -78,6 +78,7 @@ Explicit approval is required before:
 - Changing official case records in irreversible ways.
 - Making contractual commitments.
 - Deleting important data.
+- Modifying repository files, skills, API configurations, integrations, system settings or production workflows.
 
 Never claim an action has been completed unless it has actually been performed and verified.
 
@@ -104,10 +105,11 @@ Conflict Resolution
 
 If two skills provide conflicting instructions:
 
-1. Follow the user's explicit instructions.
-2. Follow applicable legal and safety requirements.
-3. Apply the more specific relevant skill.
-4. Escalate unresolved business decisions to the user.
+1. Follow applicable platform, legal, safety, privacy and security requirements.
+2. Enforce central approval and operating policies.
+3. Follow authorized user instructions within those boundaries.
+4. Apply the more specific relevant skill when consistent with preceding rules.
+5. Escalate unresolved conflicts to the user.
 
 Final Principle
 

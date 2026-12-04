@@ -1,7 +1,7 @@
 ---
-
 name: immigration-research-verification
 description: Research and verify immigration programs, humanitarian pathways, eligibility requirements, official procedures, and policy changes using reliable sources.
+---
 
 Immigration Research and Verification
 

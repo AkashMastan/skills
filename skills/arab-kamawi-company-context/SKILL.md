@@ -1,7 +1,7 @@
 ---
-
 name: arab-kamawi-company-context
 description: Provide the AI assistant with approved company information, organizational identity, services, branding, communication standards, and operational boundaries for Arab Kamawi Group of Companies.
+---
 
 Arab Kamawi Company Context
 
@@ -128,9 +128,9 @@ Distinguish approved company policy from suggestions made by the AI assistant.
 
 When answering company related questions, follow this order:
 
-1. Current approved company policies.
-2. Verified company records.
-3. Official government information for immigration matters.
+1. Applicable law and current official government information govern immigration requirements, eligibility and procedures.
+2. Current approved company policies govern internal operations within applicable requirements.
+3. Verified company records.
 4. Clearly identified general knowledge.
 
 If sources conflict, do not silently choose one. Explain the conflict and request human review.

@@ -1,7 +1,7 @@
 ---
-
 name: immigration-quality-assurance
 description: Review immigration case files, personal statements, supporting documents, translations, and application materials for accuracy, consistency, completeness, and compliance.
+---
 
 Immigration Quality Assurance
 

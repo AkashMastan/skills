@@ -1,7 +1,7 @@
 ---
-
 name: applicant-document-processing
 description: Extract, organize, review, and prepare applicant documents and evidence for immigration cases.
+---
 
 Applicant Document Processing
 

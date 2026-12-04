@@ -1,7 +1,7 @@
 ---
-
 name: immigration-knowledge-base
 description: Build, organize, maintain, and retrieve Arab Kamawi's verified immigration knowledge, policies, procedures, templates, and operational guidance.
+---
 
 Immigration Knowledge Base
 
