@@ -59,7 +59,8 @@ Use consistent task statuses:
 5. Waiting for external response.
 6. Completed.
 7. Cancelled.
-8. Overdue.
+
+Track overdue as a separate flag for unfinished tasks past their due date. Preserve the underlying task status.
 
 Never mark a task completed without confirming that the required work was performed.
 
