@@ -1,7 +1,7 @@
 ---
-
 name: immigration-fee-and-payment-management
 description: Manage transparent immigration service quotations, payment records, receipts, refunds, outstanding balances, and financial reporting.
+---
 
 Immigration Fee and Payment Management
 
@@ -156,4 +156,8 @@ Explicit approval is required before collecting money, issuing refunds, changing
 
 12. Final principle
 
-Every financial transaction must be accurate, traceable, transparent, and properly authorized.,
+Every financial transaction must be accurate, traceable, transparent, and properly authorized.
+
+## Additional operating safeguards
+
+Own quotations and applicant billing; use financial management as the authoritative transaction ledger. Record quotation version and approval, fee source and verification date. Separate invoice status from transaction status; reconcile partial payments and refunds without double counting. Record exchange rate source and date when conversion is required. Verify recipient and payment details before any approved transfer.

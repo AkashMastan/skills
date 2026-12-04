@@ -1,7 +1,7 @@
 ---
-
 name: immigration-client-feedback-and-satisfaction
 description: Collect, analyze, and manage applicant feedback to improve service quality, communication, and client satisfaction at Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Client Feedback and Satisfaction
 
@@ -134,3 +134,7 @@ Never publish private applicant feedback without appropriate consent.
 The assistant may collect feedback, categorize responses, prepare reports, and recommend improvements.
 
 A human supervisor must approve public testimonials, compensation, formal complaint decisions, policy changes, and consequential responses to applicants.
+
+## Additional operating safeguards
+
+Obtain approval before sending surveys or follow ups. Record voluntary consent, response count and denominator where known; distinguish nonresponse from dissatisfaction. Never condition service on positive feedback. Record testimonial consent scope and withdrawal handling.

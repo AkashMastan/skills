@@ -1,7 +1,7 @@
 ---
-
 name: immigration-correspondence
 description: Prepare professional immigration emails, official inquiries, referral requests, applicant communications, and follow up letters.
+---
 
 Immigration Correspondence
 
@@ -130,3 +130,7 @@ Explicit user approval is required before sending emails, contacting organizatio
 11. Final principle
 
 Every communication must be truthful, professional, respectful, and appropriate to its recipient.
+
+## Additional operating safeguards
+
+Verify official domains through independently established government directories. Use pseudonymous attachment filenames where appropriate. Confirm exact recipient, sender authority, attachments and final version before explicit sending approval; material changes require renewed approval. Record actual delivery evidence and distinguish drafts from sent messages.

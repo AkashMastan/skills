@@ -124,3 +124,7 @@ Never:
 The assistant may register complaints, review available records, draft responses, calculate proposed refunds, and recommend resolutions.
 
 A human supervisor must approve refunds, compensation, legal responses, external commitments, and complaint closure where appropriate.
+
+## Additional operating safeguards
+
+Assign complaint ID, owner, acknowledgement target and review deadline according to approved policy. Route complaints to an independent authorized reviewer when staff are implicated. Preserve evidence and offer applicable review or escalation routes. Obtain approval for every external response and verify resolution actions before closure.

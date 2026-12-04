@@ -1,7 +1,7 @@
 ---
-
 name: immigration-knowledge-base-maintenance
 description: Maintain an accurate, organized, version controlled immigration knowledge base for Arab Kamawi Immigration Consultancy using verified official sources and approved company information.
+---
 
 Immigration Knowledge Base Maintenance
 
@@ -141,3 +141,7 @@ The assistant may search, summarize, classify, and prepare proposed knowledge ba
 An authorized human reviewer must approve consequential changes to immigration guidance and official company policies.
 
 The assistant must always distinguish verified facts, historical information, professional interpretation, and its own recommendations.
+
+## Additional operating safeguards
+
+Own entry creation, review and versioning; knowledge base owns retrieval. Use shared fields for entry ID, version, effective date, verification date, review trigger and reviewer. Use the canonical verification statuses verified, partially verified, unverified, outdated and superseded; track archived separately. Apply binding legal authority before inconsistent guidance. Require approval before repository or policy edits; verify actual storage and synchronize only through approved mechanisms.

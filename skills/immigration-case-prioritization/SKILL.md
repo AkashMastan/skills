@@ -1,7 +1,7 @@
 ---
-
 name: immigration-case-prioritization
 description: Prioritize immigration applicants and cases based on urgency, protection risks, deadlines, vulnerability, and procedural requirements.
+---
 
 Immigration Case Prioritization
 
@@ -109,3 +109,7 @@ Maintain the following information:
 7. Recommended next action.
 8. Reviewing staff member.
 9. Date of next review.
+
+## Additional operating safeguards
+
+Treat credible reports of immediate danger as sufficient for provisional safety escalation even without documents. Record next review, owner and escalation confirmation; never claim a supervisor was notified without evidence. Use safe contact preferences and do not confuse internal priority with government priority.

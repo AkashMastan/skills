@@ -1,7 +1,7 @@
 ---
-
 name: immigration-financial-management
 description: Manage applicant service fees, payment records, invoices, refunds, financial reporting, and financial controls for Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Financial Management
 
@@ -142,3 +142,7 @@ The assistant may prepare invoices, calculate balances, organize payment records
 A human supervisor must approve refunds, discounts, fee changes, financial transfers, and other consequential financial actions.
 
 The assistant must never initiate payments or transfers without explicit authorization.
+
+## Additional operating safeguards
+
+Own the authoritative transaction ledger and reconciliation; link quotations and invoices from fee management. Use unique transaction IDs, separate invoice balance from settlement status, and record partial refunds, reversals and fees separately. Never aggregate currencies without documented exchange rates. Require independent review for adjustments and refunds; verify actual settlement and preserve audit history.

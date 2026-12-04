@@ -1,7 +1,7 @@
 ---
-
 name: immigration-incident-response-and-business-continuity
 description: Handle operational disruptions, security incidents, data loss, system outages, and emergency recovery for Arab Kamawi Immigration Consultancy.
+---
 
 Immigration Incident Response and Business Continuity
 
@@ -48,7 +48,7 @@ If applicant information may have been exposed:
 6. Escalate to the responsible manager.
 7. Follow applicable privacy and reporting requirements.
 
-Do not contact affected applicants or external authorities without the required approval, unless an immediate legal obligation applies.
+Escalate immediate legal notification obligations to authorized personnel without delay; obtain explicit approval before assistant external contact.
 
 4. System Outages
 
@@ -60,7 +60,7 @@ For unavailable systems:
 4. Use authorized alternative communication methods.
 5. Maintain a temporary record of urgent case activities.
 6. Reconcile temporary records after service restoration.
-7. Confirm that no deadlines or applicant commitments were missed.
+7. Check whether deadlines or applicant commitments were missed and escalate any findings.
 
 Never use unauthorized platforms to store confidential applicant documents.
 
@@ -137,7 +137,7 @@ The assistant may identify incidents, organize evidence, prepare incident report
 
 Explicit human approval is required before:
 
-- Disabling business systems or accounts, except where an established emergency procedure authorizes immediate containment.
+- Disabling business systems or accounts, including emergency containment actions by the assistant.
 - Restoring or deleting business data.
 - Contacting external parties about an incident.
 - Sharing applicant information.
@@ -148,3 +148,7 @@ Explicit human approval is required before:
 Final Principle
 
 Protect people first, preserve evidence, contain harm, maintain essential services, and restore operations through documented and authorized procedures.
+
+## Additional operating safeguards
+
+Assign severity, incident owner, notification deadline and evidence references. Escalate legal reporting obligations promptly to authorized personnel; do not independently contact external parties or change systems. Use approved containment and recovery plans, record execution evidence, and verify missed deadlines rather than assuming none occurred. Obtain approval before procedure changes and closure.
